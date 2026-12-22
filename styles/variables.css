@@ -8,7 +8,7 @@
   --heading-color: var(--accent-color);
   --highlight-text-color: var(--background-color);
   --rec-display: flex;
-  --footer-shadow-color: #ff0070;
+  --title-shadow-color: var(--accent-color);
   --font-family: 'IBM Plex Mono', monospace;
   --font-size: 1.125rem;
   --page-padding: 10px;
@@ -24,6 +24,7 @@
 
 @media (width >= 1024px) {
   :root {
+    --title-shadow-color: #ff0070;
     --section-title-width: calc((100% - 2 * var(--card-gap)) / 3);
   }
 }

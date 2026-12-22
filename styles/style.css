@@ -104,7 +104,7 @@
   color: var(--title-color);
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   line-height: 0.825;
-  text-shadow: 4px 4px 0 var(--accent-color);
+  text-shadow: 4px 4px 0 var(--title-shadow-color);
 }
 
 .header__description {
@@ -179,7 +179,7 @@
 }
 
 .footer .page-title {
-  text-shadow: 2px 2px 0 var(--footer-shadow-color);
+  text-shadow: 2px 2px 0 var(--title-shadow-color);
 }
 
 @media (width < 375px) {
@@ -256,6 +256,10 @@
 
   .header__theme-menu-list {
     flex-direction: row;
+  }
+
+  .header__description {
+    inline-size: calc(50% - 1px);
   }
 
   .distractions .cards {
