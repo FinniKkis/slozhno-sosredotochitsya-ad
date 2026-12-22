@@ -14,4 +14,4 @@
 
 Страница свёрстана [по макету в Figma](https://www.figma.com/design/qhgelUhPHUbJVf3jgZsaD7/3-спринт.-Проектная-работа?node-id=0-1&p=f&t=iwmxUx28v9TMZSt1-0). Базовые стили рассчитаны на телефоны. От 768 пикселей заголовки двух разделов располагаются слева от текста, а галерея собирается в сетку. От 1024 пикселей кнопки тем и карточки раздела «Что снижает концентрацию внимания?» выстраиваются в ряд.
 
-Разметка находится в [index.html](index.html), адаптивные сетки и состояния элементов — в [style.css](styles/style.css). Общие переменные заданы в [variables.css](styles/variables.css), цвета и фон тем — в [light.css](styles/light.css) и [dark.css](styles/dark.css). За переключение тем отвечает [script.js](scripts/script.js).
+Разметка находится в [index.html](index.html), адаптивные сетки и состояния элементов - в [style.css](styles/style.css). Общие переменные заданы в [variables.css](styles/variables.css), цвета и фон тем - в [light.css](styles/light.css) и [dark.css](styles/dark.css). За переключение тем отвечает [script.js](scripts/script.js).
